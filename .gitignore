@@ -14,3 +14,11 @@ npm-debug.log
 
 #mac cache 
 .DS_Store
+
+# Optional demo and tool assets restored from vap-assets-v1
+/Android/PlayerProj/app/src/main/assets/*.mp4
+/web/demo/src/components/demo.mp4
+/images/anim[1-5].gif
+/tool/simple_demo/
+/tool/vapx_demo/
+/tool/vapxTool/frameworks/

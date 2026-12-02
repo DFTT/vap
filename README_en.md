@@ -18,11 +18,7 @@ Demo show：
 
 [Web demo](https://egame.qq.com/vap)
 
-![](./images/anim1.gif)
-
 And VAP can also merge custom attributes (such as user name, avatar) into the animation.
-
-![](./images/anim2.gif)
 
 
 
@@ -45,6 +41,16 @@ More detail: [Introduction.md](./Introduction.md)
 ## Platform support
 
 Platform：[Android](./Android), [iOS](./iOS), [web](./web). 
+
+### Local development assets
+
+The iOS demo test clips are included in the repository. To run the Android or Web demo, or build the macOS asset tool, restore the files from the local asset archive by running this command from the repository root.
+
+```sh
+./tool/restore-assets.sh /path/to/vap-assets-v1.tar.gz
+```
+
+Restoring the archive overwrites files at the same paths. Back up any local asset edits first.
 
 Generation tool：[VapTool](./tool)
 

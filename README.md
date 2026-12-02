@@ -17,11 +17,7 @@ VAP（Video Animation Player）是企鹅电竞开发，用于播放酷炫动画�
 
 [展示主页](https://egame.qq.com/vap)
 
-![](./images/anim1.gif)
-
 而且VAP还能在动画中融入自定义的属性（比如用户名称, 头像）
-
-![](./images/anim2.gif)
 
 
 
@@ -44,6 +40,16 @@ VAP|***1.5M***|***硬解***|***全支持***
 ## 平台支持
 
 支持：[Android](./Android), [iOS](./iOS), [web](./web). 接入说明在对应平台目录中
+
+### 本地开发素材
+
+iOS Demo 的两个测试视频已随仓库提供。运行 Android 或 Web Demo，或构建 macOS 素材工具前，需要从本地素材备份恢复文件。在仓库根目录运行以下命令。
+
+```sh
+./tool/restore-assets.sh /path/to/vap-assets-v1.tar.gz
+```
+
+恢复操作会覆盖同名素材。请先备份你修改过的本地素材。
 
 素材制作工具：[VapTool](./tool) (工具使用说明在tool目录下)
 
